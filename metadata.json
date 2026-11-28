@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Lumière — 3D Gesture Art Gallery",
+  "description": "手势驱动的沉浸式 3D 古典艺术画廊，支持隔空滑动选画、握拳松手粒子成画往返转场与作品背景导览。",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Cormorant Garamond", "Noto Serif SC", "Songti SC", Georgia, serif;
+    --font-sans: "Plus Jakarta Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: #526c82;
+  }
+}
+
+.font-museum {
+  font-family: var(--font-display);
+}
+
+.font-ui {
+  font-family: var(--font-sans);
+}
+
+/* Custom subtle scrollbars for long curatorial notes if needed on smaller screens */
+.museum-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.museum-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.museum-scroll::-webkit-scrollbar-thumb {
+  background: rgba(182, 152, 92, 0.35);
+  border-radius: 2px;
+}
+
+.wall-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.wall-scroll::-webkit-scrollbar {
+  display: none;
+}
